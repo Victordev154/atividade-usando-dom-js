@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Minha Pagina Interativa</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; line-height: 1.6; }
+        .section { margin-bottom: 20px; border: 1px solid #ddd; padding: 10px; }
+        button { cursor: pointer; margin-right: 5px; }
+    </style>
+</head>
+<body>
+
+    <h1>DOM: Página Interativa com JavaScript</h1>
+
+    <div class="section">
+        <button id="btnInc">Incrementar</button>
+        <button id="btnDec">Decrementars</button>
+        <p>Contagem: <span id="contador">0</span></p>
+    </div>
+
+    <div class="section">
+        <input type="text" id="campoTexto" placeholder="Digite e aperte Enter">
+        <p><span id="numCaracteres">0</span> caracteres (sem espaços)</p>
+        <div id="listaParagrafos"></div>
+    </div>
+
+    <div class="section">
+        <select id="tipoLista">
+            <option value="ul">Lista Não Ordenada</option>
+            <option value="ol">Lista Ordenada</option>
+        </select>
+        <button id="btnLista">Adicionar Lista de Exemplo</button>
+        <div id="areaListas"></div>
+    </div>
+
+    <button id="btnReset">Resetar Tudo</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
